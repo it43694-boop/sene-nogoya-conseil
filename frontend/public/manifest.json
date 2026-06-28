@@ -1,0 +1,22 @@
+{
+  "short_name": "AgroShop",
+  "name": "AgroShop Mali - Agrofournitures et conseils",
+  "icons": [
+    {
+      "src": "/default-product.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/default-product.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1a16",
+  "theme_color": "#84d27a",
+  "description": "AgroShop Mali - votre boutique en ligne pour semences, fertilisants et conseils agricoles",
+  "scope": "/"
+}

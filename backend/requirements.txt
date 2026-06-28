@@ -1,0 +1,51 @@
+# =============================================
+# AGROSHOP MALI — Requirements Python
+# =============================================
+
+# Core Django
+Django==4.2.11
+djangorestframework==3.15.1
+djangorestframework-simplejwt==5.3.1
+django-cors-headers==4.3.1
+django-environ==0.11.2
+django-filter==24.2
+drf-nested-routers==0.92
+
+# Base de données
+psycopg2-binary==2.9.10
+
+# Cache & Queue
+redis==5.0.3
+celery==5.3.6
+django-celery-beat==2.6.0      # Tâches planifiées (rappels saisonniers)
+django-celery-results==2.5.1
+
+# Stockage fichiers (photos produits)
+django-storages==1.14.2
+boto3==1.34.51                 # AWS S3
+
+# Paiements Mobile Money Mali
+requests==2.31.0               # Pour appels API Orange Money, Wave, Moov
+cryptography==42.0.5           # Signature des webhooks
+
+# SMS / WhatsApp
+africastalking==1.2.5          # SMS Bamako & régions
+
+# Utilitaires
+Pillow==12.2.0                 # Traitement images produits
+django-extensions==3.2.3
+python-decouple==3.8
+gunicorn==21.2.0
+whitenoise==6.6.0              # Fichiers statiques en prod
+
+# Sécurité
+django-ratelimit==4.1.0        # Anti-fraude sur les endpoints paiement
+
+# Export Excel / Rapports
+openpyxl==3.1.2
+reportlab==4.1.0               # PDF (factures, reçus)
+
+# Dev uniquement
+django-debug-toolbar==4.3.0
+factory-boy==3.3.0             # Données de test
+pytest-django==4.8.0

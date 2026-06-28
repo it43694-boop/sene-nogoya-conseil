@@ -1,0 +1,11 @@
+{
+  "name": "agroshop-functions",
+  "description": "Cloud Functions for Agroshop (webhook relay, payments helpers)",
+  "version": "0.1.0",
+  "engines": { "node": "18" },
+  "dependencies": {
+    "firebase-admin": "^11.11.0",
+    "firebase-functions": "^4.4.1",
+    "node-fetch": "^2.6.7"
+  }
+}

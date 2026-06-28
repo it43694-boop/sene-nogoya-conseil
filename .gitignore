@@ -1,0 +1,74 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+venv/
+.env
+.env.*
+*.log
+.Python
+env/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Django
+staticfiles/
+media/
+*.pot
+*.py[cod]
+local_settings.py
+db.sqlite3-journal
+/static
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/build
+/dist
+
+# VS Code & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+tmp/
+temp/
+test-results/
+
+# Build & Distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
